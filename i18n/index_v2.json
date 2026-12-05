@@ -8,7 +8,7 @@
             "size": 337697,
             "translated": 2405,
             "fuzzy": 4,
-            "untranslated": 10
+            "untranslated": 16
         },
         "cs": {
             "file": "4707bfe252b22a2dcb3d7142fe9cf638ecddefee.class",
@@ -16,7 +16,7 @@
             "size": 359901,
             "translated": 2418,
             "fuzzy": 0,
-            "untranslated": 1
+            "untranslated": 7
         },
         "de": {
             "file": "d89f2e2893ace3df0555d039e334ba477add4110.class",
@@ -24,7 +24,7 @@
             "size": 382391,
             "translated": 2418,
             "fuzzy": 0,
-            "untranslated": 1
+            "untranslated": 7
         },
         "en_AU": {
             "file": "34fd9c1bf1e0125db2bda3f56fc79ee76d7eb9f5.class",
@@ -32,7 +32,7 @@
             "size": 349837,
             "translated": 2419,
             "fuzzy": 0,
-            "untranslated": 0
+            "untranslated": 6
         },
         "en_CA": {
             "file": "c7197bae2c8d2899ccbdae2902be53512b012d45.class",
@@ -40,7 +40,7 @@
             "size": 344803,
             "translated": 2401,
             "fuzzy": 4,
-            "untranslated": 14
+            "untranslated": 20
         },
         "en_GB": {
             "file": "e53cc45950134181a7a37a52f13059e321149411.class",
@@ -48,7 +48,7 @@
             "size": 345766,
             "translated": 2393,
             "fuzzy": 16,
-            "untranslated": 10
+            "untranslated": 16
         },
         "es": {
             "file": "d4fc97a2d72b3558d8b57f1a7f9b0df2e5b5dc09.class",
@@ -56,7 +56,7 @@
             "size": 382913,
             "translated": 2419,
             "fuzzy": 0,
-            "untranslated": 0
+            "untranslated": 6
         },
         "fi": {
             "file": "fcdd83668bcf84d5ed6179f4a8546eb35cd44f6d.class",
@@ -64,7 +64,7 @@
             "size": 360325,
             "translated": 2401,
             "fuzzy": 4,
-            "untranslated": 14
+            "untranslated": 20
         },
         "fr": {
             "file": "6687dd6e4ce50aa7ebf37959d1e6e2301a238bf5.class",
@@ -72,7 +72,7 @@
             "size": 394709,
             "translated": 2417,
             "fuzzy": 2,
-            "untranslated": 0
+            "untranslated": 6
         },
         "ga": {
             "file": "3da22d788308be4d1bff198149fe4f998b35da00.class",
@@ -80,7 +80,7 @@
             "size": 386484,
             "translated": 2419,
             "fuzzy": 0,
-            "untranslated": 0
+            "untranslated": 6
         },
         "hr": {
             "file": "389e330f79c8f5fae320e4ef339aa391d5d6ce67.class",
@@ -88,7 +88,7 @@
             "size": 344509,
             "translated": 2344,
             "fuzzy": 6,
-            "untranslated": 69
+            "untranslated": 75
         },
         "hu": {
             "file": "1c430e0645feddd528b84ccc757df7df57666dcc.class",
@@ -96,7 +96,7 @@
             "size": 333079,
             "translated": 2218,
             "fuzzy": 24,
-            "untranslated": 177
+            "untranslated": 183
         },
         "id": {
             "file": "92a66df69f05c9fa2062d46689849cebc986ba32.class",
@@ -104,7 +104,7 @@
             "size": 356667,
             "translated": 2398,
             "fuzzy": 5,
-            "untranslated": 16
+            "untranslated": 22
         },
         "it": {
             "file": "e76b8fb37cc2ea101965f289ba56c7de5fb7fc57.class",
@@ -112,7 +112,7 @@
             "size": 357610,
             "translated": 2341,
             "fuzzy": 8,
-            "untranslated": 70
+            "untranslated": 76
         },
         "ja": {
             "file": "4d07a6fe4d8e3d21b6c173a26410f7b4f2658235.class",
@@ -120,7 +120,7 @@
             "size": 283685,
             "translated": 2419,
             "fuzzy": 0,
-            "untranslated": 0
+            "untranslated": 6
         },
         "ko": {
             "file": "e65d61861a0f3111ec40b5820d9cedcd0d8e75fb.class",
@@ -128,7 +128,7 @@
             "size": 281311,
             "translated": 2419,
             "fuzzy": 0,
-            "untranslated": 0
+            "untranslated": 6
         },
         "mk": {
             "file": "bc34e790d84900ccc48f691197754a536a2945c1.class",
@@ -136,7 +136,7 @@
             "size": 373518,
             "translated": 2415,
             "fuzzy": 0,
-            "untranslated": 4
+            "untranslated": 10
         },
         "nl": {
             "file": "3dd04bcb50cf3fc02e829e5bf9e6d9de13486f23.class",
@@ -144,7 +144,7 @@
             "size": 344221,
             "translated": 2268,
             "fuzzy": 11,
-            "untranslated": 140
+            "untranslated": 146
         },
         "pl": {
             "file": "fb21e901f6c6c69ac2b929d24852572c64df7d0d.class",
@@ -152,7 +152,7 @@
             "size": 347365,
             "translated": 2321,
             "fuzzy": 18,
-            "untranslated": 80
+            "untranslated": 86
         },
         "pt_BR": {
             "file": "c8df5bde8b1f359b7238e9b4a377d3a881d33338.class",
@@ -160,7 +160,7 @@
             "size": 364746,
             "translated": 2386,
             "fuzzy": 6,
-            "untranslated": 27
+            "untranslated": 33
         },
         "pt_PT": {
             "file": "75babf1578f18c1cb78edbf2b2844979669f8ebb.class",
@@ -168,7 +168,7 @@
             "size": 341808,
             "translated": 2231,
             "fuzzy": 27,
-            "untranslated": 161
+            "untranslated": 167
         },
         "ro": {
             "file": "bfdcef27b8bbfba73130bec893a90ebcb870099b.class",
@@ -176,13 +176,13 @@
             "size": 343005,
             "translated": 2204,
             "fuzzy": 40,
-            "untranslated": 175
+            "untranslated": 181
         },
         "ru": {
             "file": "b3c84b2c1a0e056583c9692a4e43275a0e2edcae.class",
             "sha1": "b3c84b2c1a0e056583c9692a4e43275a0e2edcae",
             "size": 376020,
-            "translated": 2420,
+            "translated": 2426,
             "fuzzy": 0,
             "untranslated": 0
         },
@@ -192,7 +192,7 @@
             "size": 331880,
             "translated": 2191,
             "fuzzy": 23,
-            "untranslated": 205
+            "untranslated": 211
         },
         "sv": {
             "file": "029643620c057c5750bff03417f13af4e5b8b353.class",
@@ -200,7 +200,7 @@
             "size": 361151,
             "translated": 2419,
             "fuzzy": 0,
-            "untranslated": 0
+            "untranslated": 6
         },
         "tr": {
             "file": "e3b1dd940926744e718791e9898f2c46620e1035.class",
@@ -208,7 +208,7 @@
             "size": 343932,
             "translated": 2362,
             "fuzzy": 4,
-            "untranslated": 53
+            "untranslated": 59
         },
         "uk": {
             "file": "bb60b9b45b8acc7ff66b76d57931099c5cf24917.class",
@@ -216,15 +216,15 @@
             "size": 348399,
             "translated": 2343,
             "fuzzy": 7,
-            "untranslated": 69
+            "untranslated": 75
         },
         "uz": {
-            "file": "da44eecc9e6e66ad4cfcdb9184f05c61d5fba192.class",
-            "sha1": "da44eecc9e6e66ad4cfcdb9184f05c61d5fba192",
-            "size": 357008,
-            "translated": 2185,
-            "fuzzy": 198,
-            "untranslated": 36
+            "file": "39a0445f12f00ad1fe27a30597978a0b07ee2711.class",
+            "sha1": "39a0445f12f00ad1fe27a30597978a0b07ee2711",
+            "size": 357010,
+            "translated": 2184,
+            "fuzzy": 199,
+            "untranslated": 42
         },
         "vi": {
             "file": "5ca8183861dea1dc64a7ca891b51aaef7a462f84.class",
@@ -232,7 +232,7 @@
             "size": 343366,
             "translated": 2343,
             "fuzzy": 8,
-            "untranslated": 68
+            "untranslated": 74
         },
         "zh": {
             "file": "13c1bf596f0cff0caafab6b8ae189f0555ab0ae1.class",
@@ -240,7 +240,7 @@
             "size": 254231,
             "translated": 2419,
             "fuzzy": 0,
-            "untranslated": 0
+            "untranslated": 6
         },
         "zh_TW": {
             "file": "d8911a01f5ccd7751a137bee0005b5af1f2a23eb.class",
@@ -248,7 +248,7 @@
             "size": 243336,
             "translated": 2349,
             "fuzzy": 8,
-            "untranslated": 62
+            "untranslated": 68
         }
     }
 }
