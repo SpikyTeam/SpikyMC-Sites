@@ -115,12 +115,12 @@
             "untranslated": 95
         },
         "ja": {
-            "file": "c84c46c5f34d1aba44c220e8a094e55a3f8737f8.class",
-            "sha1": "c84c46c5f34d1aba44c220e8a094e55a3f8737f8",
-            "size": 283800,
-            "translated": 2419,
-            "fuzzy": 2,
-            "untranslated": 24
+            "file": "752322b7a71d03749cc149715d2b5a0019c33c61.class",
+            "sha1": "752322b7a71d03749cc149715d2b5a0019c33c61",
+            "size": 287303,
+            "translated": 2445,
+            "fuzzy": 0,
+            "untranslated": 0
         },
         "ko": {
             "file": "3dfe4a6d2fe659a46c60de4d0b48431d27d2b6f1.class",
