@@ -27,12 +27,12 @@
             "untranslated": 1
         },
         "en_AU": {
-            "file": "d98a4fcdc8cd8978993f5afe6fa88c4721a94fed.class",
-            "sha1": "d98a4fcdc8cd8978993f5afe6fa88c4721a94fed",
-            "size": 349960,
-            "translated": 2419,
-            "fuzzy": 2,
-            "untranslated": 32
+            "file": "0a1219a0c1d4a0c98222252d0e372bdf7401009b.class",
+            "sha1": "0a1219a0c1d4a0c98222252d0e372bdf7401009b",
+            "size": 355421,
+            "translated": 2453,
+            "fuzzy": 0,
+            "untranslated": 0
         },
         "en_CA": {
             "file": "c8524c0e410fa651dbde99b10c5188f4bba2c17d.class",
@@ -107,20 +107,20 @@
             "untranslated": 49
         },
         "it": {
-            "file": "7651c3c491e9129286eec3b6fc7cc2ed591810c9.class",
-            "sha1": "7651c3c491e9129286eec3b6fc7cc2ed591810c9",
-            "size": 358387,
+            "file": "85c1a34eeff0cb9f16944342d811c3c28c20f0a0.class",
+            "sha1": "85c1a34eeff0cb9f16944342d811c3c28c20f0a0",
+            "size": 359169,
             "translated": 2345,
-            "fuzzy": 9,
-            "untranslated": 99
+            "fuzzy": 13,
+            "untranslated": 95
         },
         "ja": {
-            "file": "752322b7a71d03749cc149715d2b5a0019c33c61.class",
-            "sha1": "752322b7a71d03749cc149715d2b5a0019c33c61",
-            "size": 287303,
-            "translated": 2445,
+            "file": "fe974ffed35ab04a0d8fac11a5a84ae3e663325a.class",
+            "sha1": "fe974ffed35ab04a0d8fac11a5a84ae3e663325a",
+            "size": 287409,
+            "translated": 2446,
             "fuzzy": 0,
-            "untranslated": 8
+            "untranslated": 7
         },
         "ko": {
             "file": "098a6bce38befcb1e0497d37b112710f67c80a04.class",
@@ -179,12 +179,12 @@
             "untranslated": 0
         },
         "sv": {
-            "file": "1b4fe21bf90991d1155314c58f8e2c41441cec3e.class",
-            "sha1": "1b4fe21bf90991d1155314c58f8e2c41441cec3e",
-            "size": 367066,
-            "translated": 2452,
+            "file": "6169e5f6fe05c6046a350a6a5ee6d487cb76116f.class",
+            "sha1": "6169e5f6fe05c6046a350a6a5ee6d487cb76116f",
+            "size": 367133,
+            "translated": 2453,
             "fuzzy": 0,
-            "untranslated": 1
+            "untranslated": 0
         },
         "tr": {
             "file": "582a8e824cac274997e4e665a23837ec545f1446.class",
@@ -211,12 +211,12 @@
             "untranslated": 43
         },
         "vi": {
-            "file": "7e5280b6d20de21c545e26b9911c6d1c47677699.class",
-            "sha1": "7e5280b6d20de21c545e26b9911c6d1c47677699",
-            "size": 343515,
-            "translated": 2343,
+            "file": "7fbcc4e7d9592dcfce0246712c8fa31f1eaf7fd0.class",
+            "sha1": "7fbcc4e7d9592dcfce0246712c8fa31f1eaf7fd0",
+            "size": 343815,
+            "translated": 2345,
             "fuzzy": 10,
-            "untranslated": 100
+            "untranslated": 98
         },
         "zh": {
             "file": "c289852bb80c14474bbd931d9be7253a6cfc9ac0.class",
