@@ -70,8 +70,8 @@
             "file": "2514a7bda246919ddb6d3d996851dbaf75ae6da1.class",
             "sha1": "2514a7bda246919ddb6d3d996851dbaf75ae6da1",
             "size": 403075,
-            "translated": 2461,
-            "fuzzy": 2,
+            "translated": 2462,
+            "fuzzy": 1,
             "untranslated": 0
         },
         "ga": {
@@ -91,12 +91,12 @@
             "untranslated": 107
         },
         "hu": {
-            "file": "56374829faa8216b3fee685b3694e2f11d5fa285.class",
-            "sha1": "56374829faa8216b3fee685b3694e2f11d5fa285",
-            "size": 333466,
-            "translated": 2218,
+            "file": "9932ed441ce6b4e28b37d33e47f80da4a62d877b.class",
+            "sha1": "9932ed441ce6b4e28b37d33e47f80da4a62d877b",
+            "size": 333854,
+            "translated": 2220,
             "fuzzy": 28,
-            "untranslated": 217
+            "untranslated": 215
         },
         "id": {
             "file": "65c6fdbde4cc708e02929b72e53e88e43be49062.class",
