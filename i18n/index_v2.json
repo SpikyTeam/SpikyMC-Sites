@@ -19,12 +19,12 @@
             "untranslated": 42
         },
         "de": {
-            "file": "ce6862d1b0d875d4acc11e7200438e2c17f704eb.class",
-            "sha1": "ce6862d1b0d875d4acc11e7200438e2c17f704eb",
-            "size": 389836,
-            "translated": 2451,
-            "fuzzy": 4,
-            "untranslated": 8
+            "file": "c9260a6330ece001277cd559b21f52b4b13a20e0.class",
+            "sha1": "c9260a6330ece001277cd559b21f52b4b13a20e0",
+            "size": 391291,
+            "translated": 2463,
+            "fuzzy": 0,
+            "untranslated": 0
         },
         "en_AU": {
             "file": "37e77d20d6398c789e8294a334d223deca05dba2.class",
@@ -91,12 +91,12 @@
             "untranslated": 107
         },
         "hu": {
-            "file": "9932ed441ce6b4e28b37d33e47f80da4a62d877b.class",
-            "sha1": "9932ed441ce6b4e28b37d33e47f80da4a62d877b",
-            "size": 333854,
+            "file": "9ec56bd303731fffdb7c0f0e4bee8d2dcfe87c75.class",
+            "sha1": "9ec56bd303731fffdb7c0f0e4bee8d2dcfe87c75",
+            "size": 334222,
             "translated": 2220,
-            "fuzzy": 28,
-            "untranslated": 215
+            "fuzzy": 30,
+            "untranslated": 213
         },
         "id": {
             "file": "65c6fdbde4cc708e02929b72e53e88e43be49062.class",
