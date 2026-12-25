@@ -43,9 +43,9 @@
             "untranslated": 52
         },
         "en_GB": {
-            "file": "d4fa08bc14ac3ca7cb8979bd4d84d689f80f4ef7.class",
-            "sha1": "d4fa08bc14ac3ca7cb8979bd4d84d689f80f4ef7",
-            "size": 356745,
+            "file": "8a48ac5681de7743687d775f9f06147f665d91ff.class",
+            "sha1": "8a48ac5681de7743687d775f9f06147f665d91ff",
+            "size": 356741,
             "translated": 2463,
             "fuzzy": 0,
             "untranslated": 0
@@ -59,12 +59,12 @@
             "untranslated": 40
         },
         "fi": {
-            "file": "83f7b7948fcdf6c8994c933d3ef4bddda79e5482.class",
-            "sha1": "83f7b7948fcdf6c8994c933d3ef4bddda79e5482",
-            "size": 363530,
-            "translated": 2412,
-            "fuzzy": 9,
-            "untranslated": 42
+            "file": "815fd6848aea66d590bce2abfefce53b390e0e75.class",
+            "sha1": "815fd6848aea66d590bce2abfefce53b390e0e75",
+            "size": 364870,
+            "translated": 2421,
+            "fuzzy": 7,
+            "untranslated": 35
         },
         "fr": {
             "file": "2514a7bda246919ddb6d3d996851dbaf75ae6da1.class",
@@ -203,12 +203,12 @@
             "untranslated": 109
         },
         "uz": {
-            "file": "2c11b3be1eb559af7514877be3969ee0ddcd8da3.class",
-            "sha1": "2c11b3be1eb559af7514877be3969ee0ddcd8da3",
-            "size": 361559,
-            "translated": 2225,
-            "fuzzy": 188,
-            "untranslated": 50
+            "file": "6e8ef21c622f0db8cd57e4fab0a5e880a910b677.class",
+            "sha1": "6e8ef21c622f0db8cd57e4fab0a5e880a910b677",
+            "size": 362626,
+            "translated": 2233,
+            "fuzzy": 185,
+            "untranslated": 45
         },
         "vi": {
             "file": "e791c09e195326dc64a81525fd7fd00ccb91011b.class",
@@ -227,12 +227,12 @@
             "untranslated": 0
         },
         "zh_TW": {
-            "file": "b999ed45b54298437c9fdeccadae1476ac70dbcf.class",
-            "sha1": "b999ed45b54298437c9fdeccadae1476ac70dbcf",
-            "size": 247058,
-            "translated": 2366,
+            "file": "c210460671c089a4660780aa0f9e1231bc09fb0d.class",
+            "sha1": "c210460671c089a4660780aa0f9e1231bc09fb0d",
+            "size": 247535,
+            "translated": 2369,
             "fuzzy": 22,
-            "untranslated": 75
+            "untranslated": 72
         }
     }
 }
