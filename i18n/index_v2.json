@@ -155,12 +155,12 @@
             "untranslated": 40
         },
         "pt_BR": {
-            "file": "865fedd4a6533a73fa2f2a24e3d67274a421bcf2.class",
-            "sha1": "865fedd4a6533a73fa2f2a24e3d67274a421bcf2",
-            "size": 366301,
-            "translated": 2397,
+            "file": "b5cec75e1efe2864ae3f02475705bc1ed2307aef.class",
+            "sha1": "b5cec75e1efe2864ae3f02475705bc1ed2307aef",
+            "size": 366477,
+            "translated": 2398,
             "fuzzy": 4,
-            "untranslated": 62
+            "untranslated": 61
         },
         "pt_PT": {
             "file": "f231f609442f2974a03a45dab647e19bb3f6bb7a.class",
@@ -170,10 +170,18 @@
             "fuzzy": 30,
             "untranslated": 202
         },
+        "ro": {
+            "file": "6cc842517fb3ceae540c36dd424b3712de2c141a.class",
+            "sha1": "6cc842517fb3ceae540c36dd424b3712de2c141a",
+            "size": 349437,
+            "translated": 2229,
+            "fuzzy": 41,
+            "untranslated": 193
+        },
         "ru": {
-            "file": "b3c84b2c1a0e056583c9692a4e43275a0e2edcae.class",
-            "sha1": "b3c84b2c1a0e056583c9692a4e43275a0e2edcae",
-            "size": 376020,
+            "file": "f81b15e5509f3587840ad2546dc950e71d23963b.class",
+            "sha1": "f81b15e5509f3587840ad2546dc950e71d23963b",
+            "size": 376665,
             "translated": 2464,
             "fuzzy": 0,
             "untranslated": 0
@@ -203,12 +211,12 @@
             "untranslated": 109
         },
         "uz": {
-            "file": "20d15ebcee62b714fb1aedc9592c6aebfbc566c4.class",
-            "sha1": "20d15ebcee62b714fb1aedc9592c6aebfbc566c4",
-            "size": 364216,
-            "translated": 2228,
-            "fuzzy": 193,
-            "untranslated": 42
+            "file": "f6d7578421178290515daf30ed014d55882e162b.class",
+            "sha1": "f6d7578421178290515daf30ed014d55882e162b",
+            "size": 381882,
+            "translated": 2277,
+            "fuzzy": 183,
+            "untranslated": 3
         },
         "vi": {
             "file": "e791c09e195326dc64a81525fd7fd00ccb91011b.class",
