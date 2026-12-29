@@ -59,12 +59,12 @@
             "untranslated": 40
         },
         "fi": {
-            "file": "815fd6848aea66d590bce2abfefce53b390e0e75.class",
-            "sha1": "815fd6848aea66d590bce2abfefce53b390e0e75",
-            "size": 364870,
-            "translated": 2421,
-            "fuzzy": 7,
-            "untranslated": 35
+            "file": "61b87f256d2a8ff53640f7a7280ebb69797250df.class",
+            "sha1": "61b87f256d2a8ff53640f7a7280ebb69797250df",
+            "size": 367053,
+            "translated": 2443,
+            "fuzzy": 0,
+            "untranslated": 20
         },
         "fr": {
             "file": "2514a7bda246919ddb6d3d996851dbaf75ae6da1.class",
